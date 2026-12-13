@@ -1,0 +1,12 @@
+[project]
+name = "ml-text-compare"
+version = "0.1.0"
+description = "Compare of classic ML text classification algorithms"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "scikit-learn>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.8",
+    "nltk>=3.8",
+]
